@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Gecklip - Media Sniffer",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "media-sniffer@gecklip.local"
+    }
+  },
+  "permissions": [
+    "webRequest",
+    "nativeMessaging",
+    "geckoViewAddons",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "sniff.js"
+    ]
+  }
+}

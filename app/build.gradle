@@ -1,0 +1,72 @@
+plugins { id 'com.android.application' }
+android {
+    namespace = 'io.gecklip.browser'
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
+    defaultConfig {
+        applicationId = 'io.gecklip.browser'
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        ndk { abiFilters.addAll((project.findProperty('geckoAbis') ?: 'arm64-v8a').toString().split(',').toList()) }
+        versionName = '1.0.0'
+    }
+    signingConfigs {
+        debug {
+            def ksPath = System.getenv('SIGNING_KEYSTORE_PATH')
+            def ksPass = System.getenv('SIGNING_KEYSTORE_PASSWORD')
+            def ksAlias = System.getenv('SIGNING_KEY_ALIAS')
+            def keyPass = System.getenv('SIGNING_KEY_PASSWORD')
+            if (ksPath && ksPass && ksAlias && keyPass && file(ksPath).isFile()) {
+                storeFile file(ksPath)
+                storePassword ksPass
+                keyAlias ksAlias
+                keyPassword keyPass
+            }
+        }
+        release {
+            def ksPath = System.getenv('RELEASE_KEYSTORE_PATH')
+            def ksPass = System.getenv('RELEASE_KEYSTORE_PASSWORD')
+            def ksAlias = System.getenv('RELEASE_KEY_ALIAS')
+            def keyPass = System.getenv('RELEASE_KEY_PASSWORD')
+            if (ksPath && ksPass && ksAlias && keyPass && file(ksPath).isFile()) {
+                storeFile file(ksPath)
+                storePassword ksPass
+                keyAlias ksAlias
+                keyPassword keyPass
+                enableV2Signing = true
+                enableV3Signing = true
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            debuggable = false
+            applicationIdSuffix = '.test'
+            versionNameSuffix = '-test'
+            signingConfig signingConfigs.debug
+        }
+        release {
+            debuggable = false
+            minifyEnabled = true
+            shrinkResources = true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    androidResources { noCompress.add("ja") }
+    packaging { jniLibs { useLegacyPackaging = true } }
+}
+dependencies {
+    implementation 'org.mozilla.geckoview:geckoview:162.0.20261214154921'
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.2.0'
+    testImplementation 'junit:junit:4.13.2'
+}

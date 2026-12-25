@@ -1,0 +1,357 @@
+<resources>
+    <string name="app_name">Gecklip</string>
+
+    <!-- Common buttons & labels -->
+    <string name="action_ok">확인</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_close">닫기</string>
+    <string name="action_done">완료</string>
+    <string name="action_save">저장</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_open">열기</string>
+    <string name="action_copy">복사</string>
+    <string name="action_share">공유</string>
+    <string name="action_retry">재시도</string>
+    <string name="action_exit">종료</string>
+    <string name="action_hide">숨기기</string>
+    <string name="action_allow">허용</string>
+    <string name="action_deny">거부</string>
+
+    <!-- Layouts & navigation -->
+    <string name="hint_address">검색어 또는 주소 입력</string>
+    <string name="hint_find_in_page">페이지 내 검색</string>
+    <string name="shortcut_bookmarks">북마크</string>
+    <string name="shortcut_history">방문 기록</string>
+    <string name="shortcut_downloads">다운로드</string>
+    <string name="cd_clear_input">입력 지우기</string>
+    <string name="cd_go">이동</string>
+    <string name="cd_refresh">새로고침</string>
+    <string name="cd_find_prev">이전 결과</string>
+    <string name="cd_find_next">다음 결과</string>
+    <string name="cd_find_close">검색 닫기</string>
+    <string name="cd_scroll_to_top">페이지 맨 위로</string>
+    <string name="cd_back">뒤로</string>
+    <string name="cd_back_cancel_edit">주소 편집 취소</string>
+    <string name="cd_back_home">새 탭 화면으로</string>
+    <string name="cd_back_close_tab">탭 닫고 이전 탭으로</string>
+    <string name="cd_forward">앞으로</string>
+    <string name="cd_new_tab">새 탭</string>
+    <string name="cd_menu">메뉴</string>
+    <string name="cd_leave_tabs">탭 목록 닫기</string>
+    <string name="cd_close_tab">탭 닫기</string>
+    <string name="cd_close_tab_named">%s 탭 닫기</string>
+    <string name="cd_cert_info">HTTPS 인증서 정보</string>
+    <string name="cd_connection_check">연결 정보 확인</string>
+    <string name="cd_enter_address">주소 입력</string>
+    <string name="cd_open_tabs">열린 탭 %d개</string>
+    <string name="cd_open_tabs_private">시크릿 · 열린 탭 %d개</string>
+    <string name="btn_private_tab">시크릿 탭</string>
+    <string name="btn_new_tab_plus">＋ 새 탭</string>
+
+    <!-- Tabs & start page -->
+    <string name="tab_new">새 탭</string>
+    <string name="tab_private">시크릿 탭</string>
+    <string name="tab_opening">페이지 여는 중…</string>
+    <string name="tab_blank">빈 페이지</string>
+    <string name="tab_load_failed">연결 실패</string>
+    <string name="tab_current">현재 탭</string>
+    <string name="tab_sleeping">절전</string>
+    <string name="tab_private_short">시크릿</string>
+    <string name="tab_start_screen">시작 화면</string>
+    <string name="tab_webpage">웹페이지</string>
+    <string name="overview_title">열린 탭  %d</string>
+    <string name="start_private_subtitle">일반 탭과 쿠키가 분리되며 방문 기록은 저장되지 않습니다.</string>
+    <string name="start_search_subtitle">%s에서 검색</string>
+    <string name="notice_first_tab">첫 번째 탭입니다</string>
+    <string name="notice_last_tab">마지막 탭입니다</string>
+    <string name="notice_crash_stopped">페이지가 반복 종료되어 자동 복구를 멈췄습니다. 새로고침해 주세요.</string>
+
+    <!-- Menu -->
+    <string name="menu_title">메뉴</string>
+    <string name="menu_bookmark_add">북마크 추가</string>
+    <string name="menu_bookmark_remove">북마크 해제</string>
+    <string name="menu_find">페이지 검색</string>
+    <string name="menu_share">공유</string>
+    <string name="menu_copy_url">주소 복사</string>
+    <string name="menu_detected_videos">감지된 영상 저장</string>
+    <string name="menu_detected_images">감지된 이미지 저장</string>
+    <string name="menu_reopen_tab">방금 닫은 탭 다시 열기</string>
+    <string name="menu_site_popups">사이트 팝업 설정</string>
+    <string name="menu_connection_info">연결 진단</string>
+    <string name="menu_bookmarks">북마크 목록</string>
+    <string name="menu_history">방문 기록</string>
+    <string name="menu_downloads">다운로드</string>
+    <string name="menu_open_private_tab">시크릿 탭 열기</string>
+    <string name="menu_settings">브라우저 설정</string>
+    <string name="menu_close_tab">현재 탭 닫기</string>
+    <string name="badge_count">%d개</string>
+    <plurals name="badge_items">
+        <item quantity="other">%d개 항목</item>
+    </plurals>
+    <string name="badge_https_verified">HTTPS 확인됨</string>
+    <string name="badge_needs_check">확인 필요</string>
+
+    <!-- Settings -->
+    <string name="settings_title">브라우저 설정</string>
+    <string name="settings_subtitle">설정을 변경해도 창이 닫히지 않습니다</string>
+    <string name="settings_section_general">화면 및 일반</string>
+    <string name="settings_section_privacy">개인정보 및 보안</string>
+    <string name="settings_section_features">영상 및 탐색</string>
+    <string name="settings_dark_mode">다크 모드</string>
+    <string name="settings_dark_mode_sub">앱 화면과 웹페이지 어두운 테마 적용 (탭 유지)</string>
+    <string name="settings_desktop_mode">데스크톱 사이트</string>
+    <string name="settings_desktop_mode_sub">PC 화면 레이아웃으로 페이지 요청</string>
+    <string name="settings_auto_hide">스크롤 시 도구 모음 숨기기</string>
+    <string name="settings_auto_hide_sub">아래로 스크롤하면 주소창과 하단 바 자동 숨김</string>
+    <string name="settings_search_engine">기본 검색 엔진</string>
+    <string name="settings_ad_block">광고 및 추적 차단</string>
+    <string name="settings_ad_block_sub">Gecko 추적 방지 + 내장 로컬 광고 필터 적용</string>
+    <string name="settings_https_bypass">HTTPS 우회</string>
+    <string name="settings_https_bypass_sub">보안 DNS(DoH+ECH) 또는 SNI 패킷 분할로 차단 우회</string>
+    <string name="settings_doh_provider">보안 DNS 서버</string>
+    <string name="settings_doh_provider_sub">DoH · SNI 우회 시 사용할 암호화 DNS</string>
+    <string name="settings_doh_dialog_title">보안 DNS 서버 (DoH)</string>
+    <string name="settings_bypass_dialog_title">HTTPS 우회 모드</string>
+    <string name="settings_clear_title">쿠키·로그인·방문 정보 삭제</string>
+    <string name="settings_clear_sub">모든 탭을 닫고 사이트 로그인·캐시·기록을 지웁니다</string>
+    <string name="settings_clear_confirm_title">모든 사이트에서 로그아웃할까요?</string>
+    <string name="settings_clear_confirm_msg">모든 탭을 닫고 이 앱의 쿠키, 사이트 저장소, 인증 세션, 권한, 캐시와 방문·이어보기·다운로드 기록을 삭제합니다. 북마크와 기기에 받은 파일, 시스템 다운로드 기록은 남습니다.</string>
+    <string name="settings_clear_confirm_btn">탭 닫고 삭제</string>
+    <string name="settings_feature_seek">전체화면 두 번 탭 · 10초 이동</string>
+    <string name="settings_feature_seek_sub">전체화면 좌/우 더블탭으로 10초 이동</string>
+    <string name="settings_feature_levels">전체화면 밝기·음량 조절</string>
+    <string name="settings_feature_levels_sub">전체화면 좌/우 가장자리 세로 드래그</string>
+    <string name="settings_feature_pip">영상 재생 중 홈 이동 시 작은 화면</string>
+    <string name="settings_feature_pip_sub">일반 탭 영상 재생·전체화면 중 홈 이동 시 PiP 전환</string>
+    <string name="settings_feature_resume">영상 이어보기</string>
+    <string name="settings_feature_resume_sub">최근 영상 최대 50개의 재생 위치 기억</string>
+    <string name="settings_feature_undo">최근 닫은 일반 탭 복구</string>
+    <string name="settings_feature_undo_sub">닫은 일반 탭 최근 10개까지 복원</string>
+    <string name="settings_feature_swipe">주소창·하단 바를 밀어 탭 전환</string>
+    <string name="settings_feature_swipe_sub">주소창 또는 하단 바 좌/우 스와이프로 빠른 탭 전환</string>
+    <string name="settings_feature_idle">15분 지난 미사용 탭 절전</string>
+    <string name="settings_feature_idle_sub">미사용 백그라운드 탭 메모리 절약</string>
+    <string name="settings_feature_popup_rules">사이트별 팝업 설정 적용</string>
+    <string name="settings_feature_popup_rules_sub">사이트별 팝업 허용/차단 규칙 적용</string>
+    <string name="notice_bypass_changed">HTTPS 우회: %s</string>
+    <string name="notice_doh_changed">보안 DNS: %s</string>
+
+    <!-- HTTPS bypass modes & status -->
+    <string name="bypass_off_label">꺼짐 (기본)</string>
+    <string name="bypass_off_short">꺼짐</string>
+    <string name="bypass_doh_label">보안 DNS (DoH + ECH)</string>
+    <string name="bypass_doh_short">보안 DNS</string>
+    <string name="bypass_sni_label">SNI 우회 (DoH + 패킷 분할)</string>
+    <string name="bypass_sni_short">SNI 우회</string>
+    <string name="bypass_status_doh">보안 DNS (%s DoH + ECH)</string>
+    <string name="bypass_status_sni">SNI 분할 %1$s (%2$s DoH)</string>
+    <string name="status_active">활성</string>
+    <string name="status_starting">준비 중</string>
+    <string name="notice_sni_proxy_failed">로컬 SNI 프록시를 시작하지 못했습니다.</string>
+
+    <!-- Popup rules -->
+    <string name="popup_block_auto">자동 팝업만 차단</string>
+    <string name="popup_block_all">새 창 모두 차단</string>
+    <string name="popup_allow_all">자동 팝업도 허용</string>
+    <string name="popup_title_private">%s · 시크릿</string>
+
+    <!-- Bookmarks & History -->
+    <string name="history_empty">저장된 방문 기록이 없습니다.</string>
+    <string name="history_clear">기록 비우기</string>
+    <string name="history_cleared">방문 기록을 비웠습니다.</string>
+    <string name="bookmark_invalid_url">북마크할 수 없는 주소입니다.</string>
+    <string name="bookmark_added">북마크에 추가했습니다.</string>
+    <string name="bookmark_removed">북마크에서 삭제했습니다.</string>
+    <string name="bookmark_delete_title">북마크 삭제</string>
+    <string name="bookmark_delete_msg">\'%s\' 북마크를 삭제할까요?</string>
+    <string name="bookmark_add_current">+ 현재 페이지 추가</string>
+    <string name="bookmark_remove_current">현재 페이지 해제</string>
+    <string name="bookmarks_empty">저장된 북마크가 없습니다.</string>
+
+    <!-- Connection info & errors -->
+    <string name="conn_gecko_error">Gecko 오류 %d</string>
+    <string name="conn_loaded">로드 완료</string>
+    <string name="conn_loading">로드 중</string>
+    <string name="conn_cert_verified">HTTPS 인증서 확인됨\n%1$s\n발급자  %2$s\n만료  %3$s\n인증서는 사이트의 신뢰성을 보장하지 않습니다.</string>
+    <string name="conn_cert_unverified">인증서 확인 전 또는 연결 오류 · 로그인하지 마세요.</string>
+    <string name="conn_summary">GeckoView %1$s · Android %2$s\n%3$s · %4$dms\n추적 방지 %5$s\nHTTPS 우회 %6$s</string>
+    <string name="conn_message">%1$s\n\n%2$s\n로컬 광고 필터 %3$s</string>
+    <string name="status_on">켜짐</string>
+    <string name="status_off">꺼짐</string>
+    <string name="status_unavailable">준비 중 또는 사용 불가</string>
+    <string name="error_safebrowsing">피싱 또는 악성 콘텐츠 위험으로 차단했습니다.</string>
+    <string name="error_https_only">암호화된 연결을 사용할 수 없습니다.</string>
+    <string name="error_security">인증서 또는 보안 연결을 확인할 수 없어 차단했습니다.</string>
+    <string name="error_generic">주소와 네트워크 상태를 확인해 주세요.</string>
+    <string name="error_page_heading">페이지를 열 수 없습니다</string>
+
+    <!-- Site wipe & security notices -->
+    <string name="clear_in_progress">사이트 데이터를 삭제하고 있습니다…</string>
+    <string name="clear_done">앱의 사이트 데이터와 기록을 삭제했습니다.</string>
+    <string name="clear_failed_title">삭제 완료를 확인하지 못했습니다</string>
+    <string name="clear_failed_msg">사이트를 다시 열기 전에 삭제를 재시도해 주세요.</string>
+    <string name="notice_http_blocked">암호화되지 않은 HTTP 이동을 차단했습니다.</string>
+    <string name="notice_http_upgraded">HTTP 대신 HTTPS로 연결합니다.</string>
+    <string name="notice_external_http_upgraded">외부 HTTP 링크를 HTTPS로 연결합니다.</string>
+    <string name="notice_external_invalid">열 수 없는 외부 링크입니다.</string>
+    <string name="notice_https_only">HTTPS 주소만 지원합니다.</string>
+    <string name="notice_invalid_chars">주소에 사용할 수 없는 문자가 있습니다.</string>
+    <string name="notice_check_address">주소를 확인해 주세요.</string>
+    <string name="notice_file_picker_failed">파일 선택기를 열 수 없습니다.</string>
+    <string name="notice_no_share_app">공유할 수 있는 앱이 없습니다.</string>
+    <string name="notice_ext_action_blocked">허용되지 않은 외부 앱 동작입니다.</string>
+    <string name="notice_ext_self_blocked">허용되지 않은 외부 앱 링크입니다.</string>
+    <string name="notice_ext_scheme_blocked">안전하지 않은 외부 링크 스킴을 차단했습니다.</string>
+    <string name="notice_ext_parse_failed">외부 앱 링크 형식을 해석할 수 없습니다.</string>
+    <string name="ext_open_title">외부 앱 열기</string>
+    <string name="ext_open_msg">이 링크를 외부 앱으로 열까요?\n\n%s</string>
+    <string name="notice_no_ext_app">이 링크를 열 수 있는 앱이 설치되어 있지 않습니다.</string>
+    <string name="notice_copied">복사했습니다.</string>
+    <string name="clip_url">주소</string>
+    <string name="clip_link">링크</string>
+    <string name="clip_image_url">이미지 주소</string>
+    <string name="notice_storage_error">보안 저장소 오류 · 이 항목을 읽거나 저장할 수 없습니다.</string>
+    <string name="notice_storage_permission">저장 권한이 필요합니다.</string>
+
+    <!-- Link/image long-press menu -->
+    <string name="ctx_open_new_tab">새 탭에서 열기</string>
+    <string name="ctx_open_private_tab">시크릿 탭에서 열기</string>
+    <string name="ctx_copy_link">링크 주소 복사</string>
+    <string name="ctx_save_video">영상 저장</string>
+    <string name="ctx_save_image">이미지 저장</string>
+    <string name="ctx_save_image_private">이미지 저장 · 기기에 기록이 남음</string>
+    <string name="ctx_copy_image_url">이미지 주소 복사</string>
+    <string name="ctx_open_image_new_tab">새 탭에서 이미지 열기</string>
+
+    <!-- Gestures & playback -->
+    <string name="gesture_brightness">밝기  %d%%</string>
+    <string name="gesture_volume">음량  %1$d / %2$d</string>
+    <string name="gesture_use_volume_keys">음량 버튼을 사용해 주세요</string>
+    <string name="gesture_no_seek">이 영상은 재생 위치를 제공하지 않아요</string>
+    <string name="gesture_skip_back">−10초</string>
+    <string name="gesture_skip_forward">+10초</string>
+    <string name="notice_resume_video">이어보기  %1$d:%2$02d</string>
+
+    <!-- Downloads & detected media -->
+    <string name="downloads_empty">아직 이 앱에서 시작한 다운로드 기록이 없습니다.</string>
+    <string name="downloads_clear">기록 비우기</string>
+    <string name="downloads_cleared">다운로드 기록을 비웠습니다.</string>
+    <string name="downloads_open_folder">시스템 다운로드 폴더 열기</string>
+    <string name="downloads_open_folder_failed">시스템 다운로드 앱을 열 수 없습니다.</string>
+    <string name="downloads_in_progress_title">%s (진행 중)</string>
+    <string name="downloads_in_progress_sub">%s · 눌러서 취소</string>
+    <string name="downloads_cancel_title">다운로드 취소</string>
+    <string name="downloads_cancel_msg">\'%s\' 저장을 취소할까요?</string>
+    <string name="downloads_cancel_confirm">취소하기</string>
+    <string name="downloads_keep_going">계속 받기</string>
+    <string name="downloads_done_folder">완료 (Downloads 폴더)</string>
+    <string name="downloads_missing">기록 없음 (이동/삭제됨)</string>
+    <string name="downloads_status_pending">대기 중</string>
+    <string name="downloads_status_running_pct">다운로드 중 (%1$d%% · %2$s / %3$s)</string>
+    <string name="downloads_status_running">다운로드 중 (%s)</string>
+    <string name="downloads_status_paused">일시정지 (%s)</string>
+    <string name="downloads_status_done">완료 (%s)</string>
+    <string name="downloads_status_failed">실패</string>
+    <string name="downloads_status_unknown">확인 불가</string>
+
+    <string name="ext_dl_title">파일 다운로드</string>
+    <string name="ext_dl_msg">Downloads 폴더에 저장할까요?\n\n파일: %1$s\n출처: %2$s</string>
+    <string name="ext_dl_private_warn">\n\n시크릿 탭에서도 저장된 파일은 기기에 남습니다.</string>
+    <string name="ext_dl_exec_warn">\n\n주의: 설치·실행 파일 형식입니다. 신뢰할 수 있는 출처인지 확인하세요.</string>
+    <string name="ext_dl_started">다운로드를 시작했습니다: %s</string>
+    <string name="ext_dl_failed">파일 저장에 실패했습니다.</string>
+
+    <string name="media_no_videos">감지된 영상이 없습니다. 영상을 잠시 재생한 뒤 다시 시도해 주세요.</string>
+    <string name="media_video_item">%1$s 영상%2$s</string>
+    <string name="media_videos_empty">감지된 영상이 없습니다.</string>
+    <string name="media_no_images">감지된 이미지가 없습니다. 페이지를 조금 스크롤한 뒤 다시 시도해 주세요.</string>
+    <string name="media_images_empty">감지된 이미지가 없습니다.</string>
+    <string name="media_saved_on_device_suffix"> · 기기에 저장됨</string>
+    <string name="media_save_all">모두 저장</string>
+    <string name="media_batch_image_title">이미지 일괄 저장</string>
+    <string name="media_batch_image_msg">감지된 이미지 %1$d개를 Downloads 폴더에 저장할까요?%2$s</string>
+    <string name="media_image_private_msg">Downloads 폴더에 저장할까요?\n\n%s\n시크릿 탭에서도 저장된 파일은 기기에 남습니다.</string>
+    <string name="media_video_https_only">HTTPS 영상만 저장할 수 있습니다.</string>
+    <string name="media_dash_unsupported">DASH(.mpd) 스트림은 지원하지 않습니다.</string>
+    <string name="media_hls_hint">\n\n비암호화 HLS 스트림을 하나로 저장합니다. 암호화/DRM 영상은 저장할 수 없습니다.</string>
+    <string name="media_private_hint">\n시크릿 탭에서도 저장된 파일은 기기에 남습니다.</string>
+    <string name="media_video_confirm_msg">Downloads 폴더에 저장할까요?\n\n%1$s\n출처: %2$s%3$s%4$s</string>
+
+    <string name="dl_https_only">HTTPS 주소만 저장할 수 있습니다.</string>
+    <string name="dl_image_https_only">HTTPS 이미지 파일만 저장할 수 있습니다.</string>
+    <string name="dl_no_https_images">저장할 HTTPS 이미지가 없습니다.</string>
+    <string name="dl_connecting">연결 중…</string>
+    <string name="dl_saving">저장 중…</string>
+    <string name="dl_saving_file">파일 저장 중…</string>
+    <string name="dl_saving_video">영상 저장 중…</string>
+    <string name="dl_saving_stream">스트림 영상 저장 중…</string>
+    <string name="dl_saving_image">이미지 저장 중…</string>
+    <string name="dl_saving_images_batch">이미지 일괄 저장 중…</string>
+    <plurals name="dl_images_count_title">
+        <item quantity="other">이미지 %d개</item>
+    </plurals>
+    <string name="dl_batch_progress">%1$d / %2$d 저장 중…</string>
+    <string name="dl_segments_progress">%1$d / %2$d 조각</string>
+    <string name="dl_saved">저장 완료: %s</string>
+    <string name="dl_canceled">저장을 취소했습니다.</string>
+    <string name="dl_failed">저장에 실패했습니다.</string>
+    <string name="dl_failed_reason">저장 실패 (%s)</string>
+    <string name="dl_image_canceled">이미지 저장을 취소했습니다.</string>
+    <string name="dl_image_canceled_partial">이미지 저장 취소 (%d개 저장됨)</string>
+    <string name="dl_image_failed">이미지 저장에 실패했습니다.</string>
+    <string name="dl_image_failed_reason">이미지 저장 실패 (%s)</string>
+    <plurals name="dl_images_done">
+        <item quantity="other">이미지 %d개 저장 완료</item>
+    </plurals>
+    <plurals name="dl_images_partial">
+        <item quantity="other">이미지 %1$d개 저장 완료 (%2$d개 실패)</item>
+    </plurals>
+    <string name="dl_err_no_body">응답 본문이 없습니다.</string>
+    <string name="dl_err_empty">빈 응답</string>
+    <string name="dl_err_timeout">요청 시간 초과</string>
+    <string name="dl_err_not_image">이미지 응답이 아닙니다.</string>
+    <string name="dl_err_image_too_large">이미지 크기가 너무 큽니다.</string>
+    <string name="dl_err_empty_image">빈 이미지 응답입니다.</string>
+    <string name="dl_err_not_video">영상 응답이 아닙니다 (%s)</string>
+    <string name="dl_err_playlist_resp">재생목록 응답입니다.</string>
+    <string name="dl_hls_checking">재생목록 확인 중…</string>
+    <string name="dl_hls_load_failed">재생목록을 불러오지 못했습니다.</string>
+    <string name="dl_hls_sub_load_failed">세부 재생목록을 불러오지 못했습니다.</string>
+    <string name="dl_hls_encrypted">암호화/DRM 스트림은 저장할 수 없습니다.</string>
+    <string name="dl_hls_quality">화질</string>
+    <string name="dl_hls_pick_quality">화질 선택</string>
+    <string name="dl_hls_pick_quality_no_audio">화질 선택 (오디오 분리 · 무음 주의)</string>
+    <string name="dl_hls_live">실시간 라이브 스트림은 저장할 수 없습니다.</string>
+    <string name="dl_hls_byterange">바이트 범위(BYTERANGE) HLS 스트림은 지원하지 않습니다.</string>
+    <string name="dl_hls_too_long">조각이 %d개를 넘는 긴 영상은 저장할 수 없습니다.</string>
+    <string name="dl_hls_insecure_seg">보안(HTTPS)이 아닌 조각이 포함돼 저장할 수 없습니다.</string>
+    <string name="dl_hls_no_segments">저장할 영상 세그먼트를 찾지 못했습니다.</string>
+    <string name="dl_hls_separate_audio_note">참고: 오디오 분리 스트림이라 무음으로 저장될 수 있습니다.</string>
+    <string name="dl_err_seg_no_body">세그먼트 본문 없음</string>
+    <string name="dl_err_seg_insecure">비보안 리다이렉트 차단</string>
+    <string name="dl_err_seg_not_video">영상 조각이 아닙니다</string>
+    <string name="dl_err_seg_too_large">세그먼트 크기 초과</string>
+    <string name="dl_err_seg_empty">빈 세그먼트 응답</string>
+    <string name="dl_err_playlist_too_large">재생목록이 너무 큽니다.</string>
+
+    <!-- Web prompts & permissions -->
+    <string name="prompt_alert">알림</string>
+    <string name="prompt_confirm">확인</string>
+    <string name="prompt_input">입력</string>
+    <string name="prompt_select_item">항목 선택</string>
+    <string name="prompt_disabled_item">%s (선택 불가)</string>
+    <string name="prompt_username">사용자 이름</string>
+    <string name="prompt_password">비밀번호</string>
+    <string name="prompt_auth_required">인증 필요</string>
+    <string name="prompt_sign_in">로그인</string>
+    <string name="prompt_leave_title">페이지 나가기</string>
+    <string name="prompt_leave_msg">저장하지 않은 변경 사항이 사라질 수 있습니다. 이 페이지에서 나갈까요?</string>
+    <string name="prompt_leave">나가기</string>
+    <string name="prompt_stay">머무르기</string>
+    <string name="prompt_repost_title">양식 다시 전송</string>
+    <string name="prompt_repost_msg">이 페이지를 새로고침하면 이전에 입력한 정보가 다시 전송됩니다. 계속할까요?</string>
+    <string name="prompt_resend">다시 전송</string>
+    <string name="perm_drm">보호된 미디어(DRM) 재생을 허용할까요?</string>
+    <string name="perm_storage">이 사이트의 영구 저장소 사용을 허용할까요?</string>
+    <string name="perm_third_party">서드파티 쿠키 및 사이트 데이터 접근을 허용할까요?</string>
+</resources>

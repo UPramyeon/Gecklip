@@ -1,0 +1,12 @@
+{
+  "manifest_version": 2,
+  "name": "Gecklip Reading Position",
+  "version": "1.0",
+  "browser_specific_settings": { "gecko": { "id": "reading@gecklip.local" } },
+  "permissions": ["nativeMessaging", "nativeMessagingFromContent", "geckoViewAddons"],
+  "content_scripts": [{
+    "matches": ["https://*/*"],
+    "js": ["reading.js"],
+    "run_at": "document_end"
+  }]
+}

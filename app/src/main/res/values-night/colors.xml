@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <color name="toolbar_bg">#101725</color>
+    <color name="input_bg">#202C3E</color>
+    <color name="input_text">#F0F5FF</color>
+    <color name="input_hint">#B0BED1</color>
+    <color name="accent">#91CAFF</color>
+    <color name="soft">#153959</color>
+    <color name="private_ink">#D9ADFF</color>
+    <color name="private_bg">#412957</color>
+    <color name="divider">#2B394C</color>
+    <color name="address_ink">#FFFFFF</color>
+    <color name="address_fill">#101827</color>
+    <color name="selection">#264E77</color>
+    <color name="secondary">#C2CFE3</color>
+    <color name="overview_bg">#0B111D</color>
+    <color name="primary_action">#A9D6FF</color>
+    <color name="action_text">#102339</color>
+    <color name="danger">#FF8A80</color>
+</resources>

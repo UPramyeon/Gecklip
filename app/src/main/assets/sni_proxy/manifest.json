@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Gecklip - Local SNI Proxy Router",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "sni-proxy@gecklip.local"
+    }
+  },
+  "permissions": [
+    "proxy",
+    "nativeMessaging",
+    "geckoViewAddons",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "proxy.js"
+    ]
+  }
+}

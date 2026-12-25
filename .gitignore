@@ -1,0 +1,30 @@
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+*.apk
+*.aab
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local environment & IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys & secrets (never commit)
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Temporary check artifacts
+.check.*/
+__pycache__/
+*.pyc

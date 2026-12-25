@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Gecklip - Local Filters",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "filters@gecklip.local"
+    }
+  },
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "block.js"
+    ]
+  }
+}

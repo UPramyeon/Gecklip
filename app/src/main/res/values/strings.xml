@@ -1,0 +1,361 @@
+<resources>
+    <string name="app_name">Gecklip</string>
+
+    <!-- Common buttons & labels -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_done">Done</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open">Open</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_exit">Exit</string>
+    <string name="action_hide">Hide</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_deny">Deny</string>
+
+    <!-- Layouts & navigation -->
+    <string name="hint_address">Search or enter address</string>
+    <string name="hint_find_in_page">Find in page</string>
+    <string name="shortcut_bookmarks">Bookmarks</string>
+    <string name="shortcut_history">History</string>
+    <string name="shortcut_downloads">Downloads</string>
+    <string name="cd_clear_input">Clear input</string>
+    <string name="cd_go">Go</string>
+    <string name="cd_refresh">Reload</string>
+    <string name="cd_find_prev">Previous match</string>
+    <string name="cd_find_next">Next match</string>
+    <string name="cd_find_close">Close find bar</string>
+    <string name="cd_scroll_to_top">Scroll to top</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_back_cancel_edit">Cancel editing address</string>
+    <string name="cd_back_home">Back to start page</string>
+    <string name="cd_back_close_tab">Close tab and go back</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_new_tab">New tab</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_leave_tabs">Close tab list</string>
+    <string name="cd_close_tab">Close tab</string>
+    <string name="cd_close_tab_named">Close %s tab</string>
+    <string name="cd_cert_info">HTTPS certificate info</string>
+    <string name="cd_connection_check">Check connection info</string>
+    <string name="cd_enter_address">Enter address</string>
+    <string name="cd_open_tabs">Open tabs: %d</string>
+    <string name="cd_open_tabs_private">Private · Open tabs: %d</string>
+    <string name="btn_private_tab">Private tab</string>
+    <string name="btn_new_tab_plus">+ New tab</string>
+
+    <!-- Tabs & start page -->
+    <string name="tab_new">New tab</string>
+    <string name="tab_private">Private tab</string>
+    <string name="tab_opening">Opening page…</string>
+    <string name="tab_blank">Blank page</string>
+    <string name="tab_load_failed">Connection failed</string>
+    <string name="tab_current">Current</string>
+    <string name="tab_sleeping">Sleeping</string>
+    <string name="tab_private_short">Private</string>
+    <string name="tab_start_screen">Start page</string>
+    <string name="tab_webpage">Webpage</string>
+    <string name="overview_title">Open tabs  %d</string>
+    <string name="start_private_subtitle">Cookies are isolated from regular tabs and history is not saved.</string>
+    <string name="start_search_subtitle">Search with %s</string>
+    <string name="notice_first_tab">This is the first tab</string>
+    <string name="notice_last_tab">This is the last tab</string>
+    <string name="notice_crash_stopped">Page crashed repeatedly; auto-recovery paused. Please reload.</string>
+
+    <!-- Menu -->
+    <string name="menu_title">Menu</string>
+    <string name="menu_bookmark_add">Bookmark</string>
+    <string name="menu_bookmark_remove">Bookmarked</string>
+    <string name="menu_find">Find</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_copy_url">Copy link</string>
+    <string name="menu_detected_videos">Detected videos</string>
+    <string name="menu_detected_images">Detected images</string>
+    <string name="menu_reopen_tab">Reopen closed tab</string>
+    <string name="menu_site_popups">Site popups</string>
+    <string name="menu_connection_info">Connection info</string>
+    <string name="menu_bookmarks">Bookmarks</string>
+    <string name="menu_history">History</string>
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_open_private_tab">New private tab</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_close_tab">Close tab</string>
+    <string name="badge_count">%d</string>
+    <plurals name="badge_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="badge_https_verified">HTTPS verified</string>
+    <string name="badge_needs_check">Not verified</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Changes apply without closing</string>
+    <string name="settings_section_general">Display &amp; general</string>
+    <string name="settings_section_privacy">Privacy &amp; security</string>
+    <string name="settings_section_features">Video &amp; browsing</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_dark_mode_sub">Use dark theme for app and websites (keeps tabs)</string>
+    <string name="settings_desktop_mode">Desktop site</string>
+    <string name="settings_desktop_mode_sub">Request desktop version of sites</string>
+    <string name="settings_auto_hide">Hide toolbar on scroll</string>
+    <string name="settings_auto_hide_sub">Hide address and bottom bars when scrolling down</string>
+    <string name="settings_search_engine">Default search engine</string>
+    <string name="settings_ad_block">Block ads &amp; trackers</string>
+    <string name="settings_ad_block_sub">Gecko tracking protection + built-in ad filter</string>
+    <string name="settings_https_bypass">HTTPS bypass</string>
+    <string name="settings_https_bypass_sub">Bypass network blocks using Secure DNS (DoH+ECH) or SNI split</string>
+    <string name="settings_doh_provider">Secure DNS server</string>
+    <string name="settings_doh_provider_sub">Encrypted DNS for DoH and SNI bypass</string>
+    <string name="settings_doh_dialog_title">Secure DNS server (DoH)</string>
+    <string name="settings_bypass_dialog_title">HTTPS bypass mode</string>
+    <string name="settings_clear_title">Clear browsing data</string>
+    <string name="settings_clear_sub">Close all tabs and clear site logins, cache, and history</string>
+    <string name="settings_clear_confirm_title">Clear all browsing data?</string>
+    <string name="settings_clear_confirm_msg">Closes all tabs and clears cookies, site storage, auth sessions, permissions, cache, history, resume positions, and download records. Bookmarks and saved files on your device remain.</string>
+    <string name="settings_clear_confirm_btn">Close tabs &amp; clear</string>
+    <string name="settings_feature_seek">Double-tap to skip 10s</string>
+    <string name="settings_feature_seek_sub">Double-tap left or right in fullscreen to seek 10s</string>
+    <string name="settings_feature_levels">Fullscreen brightness &amp; volume</string>
+    <string name="settings_feature_levels_sub">Swipe up or down on edges in fullscreen</string>
+    <string name="settings_feature_pip">Auto Picture-in-Picture</string>
+    <string name="settings_feature_pip_sub">Enter PiP when leaving a regular tab during video playback</string>
+    <string name="settings_feature_resume">Resume video playback</string>
+    <string name="settings_feature_resume_sub">Remember playback position for up to 50 recent videos</string>
+    <string name="settings_feature_undo">Reopen recently closed tabs</string>
+    <string name="settings_feature_undo_sub">Restore up to 10 recently closed regular tabs</string>
+    <string name="settings_feature_swipe">Swipe toolbar to switch tabs</string>
+    <string name="settings_feature_swipe_sub">Swipe left or right on address or bottom bar to switch tabs</string>
+    <string name="settings_feature_idle">Sleep idle tabs after 15 min</string>
+    <string name="settings_feature_idle_sub">Save memory on unused background tabs</string>
+    <string name="settings_feature_popup_rules">Per-site popup rules</string>
+    <string name="settings_feature_popup_rules_sub">Apply allow/block popup rules per site</string>
+    <string name="notice_bypass_changed">HTTPS bypass: %s</string>
+    <string name="notice_doh_changed">Secure DNS: %s</string>
+
+    <!-- HTTPS bypass modes & status -->
+    <string name="bypass_off_label">Off (default)</string>
+    <string name="bypass_off_short">Off</string>
+    <string name="bypass_doh_label">Secure DNS (DoH + ECH)</string>
+    <string name="bypass_doh_short">Secure DNS</string>
+    <string name="bypass_sni_label">SNI bypass (DoH + packet split)</string>
+    <string name="bypass_sni_short">SNI bypass</string>
+    <string name="bypass_status_doh">Secure DNS (%s DoH + ECH)</string>
+    <string name="bypass_status_sni">SNI split · %1$s (%2$s DoH)</string>
+    <string name="status_active">Active</string>
+    <string name="status_starting">Starting</string>
+    <string name="notice_sni_proxy_failed">Could not start local SNI proxy.</string>
+
+    <!-- Popup rules -->
+    <string name="popup_block_auto">Block auto popups</string>
+    <string name="popup_block_all">Block all popups</string>
+    <string name="popup_allow_all">Allow all popups</string>
+    <string name="popup_title_private">%s · Private</string>
+
+    <!-- Bookmarks & History -->
+    <string name="history_empty">No browsing history saved.</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_cleared">Browsing history cleared.</string>
+    <string name="bookmark_invalid_url">This address cannot be bookmarked.</string>
+    <string name="bookmark_added">Bookmark added.</string>
+    <string name="bookmark_removed">Bookmark removed.</string>
+    <string name="bookmark_delete_title">Delete bookmark</string>
+    <string name="bookmark_delete_msg">Delete \'%s\' from bookmarks?</string>
+    <string name="bookmark_add_current">+ Add page</string>
+    <string name="bookmark_remove_current">Remove</string>
+    <string name="bookmarks_empty">No bookmarks saved.</string>
+
+    <!-- Connection info & errors -->
+    <string name="conn_gecko_error">Gecko error %d</string>
+    <string name="conn_loaded">Loaded</string>
+    <string name="conn_loading">Loading</string>
+    <string name="conn_cert_verified">HTTPS certificate verified\n%1$s\nIssuer: %2$s\nExpires: %3$s\nA certificate does not guarantee site trustworthiness.</string>
+    <string name="conn_cert_unverified">Certificate unverified or connection error · Do not sign in.</string>
+    <string name="conn_summary">GeckoView %1$s · Android %2$s\n%3$s · %4$dms\nTracking protection: %5$s\nHTTPS bypass: %6$s</string>
+    <string name="conn_message">%1$s\n\n%2$s\nLocal ad filter: %3$s</string>
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <string name="status_unavailable">Starting or unavailable</string>
+    <string name="error_safebrowsing">Blocked due to phishing or malware risk.</string>
+    <string name="error_https_only">An encrypted connection is not available.</string>
+    <string name="error_security">Blocked because the certificate or secure connection could not be verified.</string>
+    <string name="error_generic">Please check the address and network connection.</string>
+    <string name="error_page_heading">Unable to load page</string>
+
+    <!-- Site wipe & security notices -->
+    <string name="clear_in_progress">Clearing site data…</string>
+    <string name="clear_done">Site data and history cleared.</string>
+    <string name="clear_failed_title">Could not verify data deletion</string>
+    <string name="clear_failed_msg">Please retry clearing before opening sites again.</string>
+    <string name="notice_http_blocked">Blocked unencrypted HTTP navigation.</string>
+    <string name="notice_http_upgraded">Upgrading HTTP to HTTPS.</string>
+    <string name="notice_external_http_upgraded">Opening external HTTP link over HTTPS.</string>
+    <string name="notice_external_invalid">Cannot open this external link.</string>
+    <string name="notice_https_only">Only HTTPS addresses are supported.</string>
+    <string name="notice_invalid_chars">Address contains unsupported characters.</string>
+    <string name="notice_check_address">Please check the address.</string>
+    <string name="notice_file_picker_failed">Could not open file picker.</string>
+    <string name="notice_no_share_app">No app available to share.</string>
+    <string name="notice_ext_action_blocked">Blocked unsupported external app action.</string>
+    <string name="notice_ext_self_blocked">Blocked invalid external app link.</string>
+    <string name="notice_ext_scheme_blocked">Blocked unsafe external link scheme.</string>
+    <string name="notice_ext_parse_failed">Could not parse external app link.</string>
+    <string name="ext_open_title">Open external app</string>
+    <string name="ext_open_msg">Open this link in an external app?\n\n%s</string>
+    <string name="notice_no_ext_app">No installed app can open this link.</string>
+    <string name="notice_copied">Copied.</string>
+    <string name="clip_url">URL</string>
+    <string name="clip_link">Link</string>
+    <string name="clip_image_url">Image URL</string>
+    <string name="notice_storage_error">Secure storage error · Cannot read or save this item.</string>
+    <string name="notice_storage_permission">Storage permission is required.</string>
+
+    <!-- Link/image long-press menu -->
+    <string name="ctx_open_new_tab">Open in new tab</string>
+    <string name="ctx_open_private_tab">Open in private tab</string>
+    <string name="ctx_copy_link">Copy link address</string>
+    <string name="ctx_save_video">Save video</string>
+    <string name="ctx_save_image">Save image</string>
+    <string name="ctx_save_image_private">Save image (kept on device)</string>
+    <string name="ctx_copy_image_url">Copy image address</string>
+    <string name="ctx_open_image_new_tab">Open image in new tab</string>
+
+    <!-- Gestures & playback -->
+    <string name="gesture_brightness">Brightness  %d%%</string>
+    <string name="gesture_volume">Volume  %1$d / %2$d</string>
+    <string name="gesture_use_volume_keys">Please use the volume buttons</string>
+    <string name="gesture_no_seek">This video does not support seeking</string>
+    <string name="gesture_skip_back">−10s</string>
+    <string name="gesture_skip_forward">+10s</string>
+    <string name="notice_resume_video">Resumed  %1$d:%2$02d</string>
+
+    <!-- Downloads & detected media -->
+    <string name="downloads_empty">No downloads started in this app yet.</string>
+    <string name="downloads_clear">Clear list</string>
+    <string name="downloads_cleared">Download history cleared.</string>
+    <string name="downloads_open_folder">Open Downloads folder</string>
+    <string name="downloads_open_folder_failed">Could not open Downloads app.</string>
+    <string name="downloads_in_progress_title">%s (in progress)</string>
+    <string name="downloads_in_progress_sub">%s · Tap to cancel</string>
+    <string name="downloads_cancel_title">Cancel download</string>
+    <string name="downloads_cancel_msg">Cancel saving \'%s\'?</string>
+    <string name="downloads_cancel_confirm">Stop download</string>
+    <string name="downloads_keep_going">Keep downloading</string>
+    <string name="downloads_done_folder">Completed (Downloads folder)</string>
+    <string name="downloads_missing">File not found (moved or deleted)</string>
+    <string name="downloads_status_pending">Pending</string>
+    <string name="downloads_status_running_pct">Downloading (%1$d%% · %2$s / %3$s)</string>
+    <string name="downloads_status_running">Downloading (%s)</string>
+    <string name="downloads_status_paused">Paused (%s)</string>
+    <string name="downloads_status_done">Completed (%s)</string>
+    <string name="downloads_status_failed">Failed</string>
+    <string name="downloads_status_unknown">Unknown</string>
+
+    <string name="ext_dl_title">Download file</string>
+    <string name="ext_dl_msg">Save to Downloads folder?\n\nFile: %1$s\nSource: %2$s</string>
+    <string name="ext_dl_private_warn">\n\nFiles saved from private tabs remain on your device.</string>
+    <string name="ext_dl_exec_warn">\n\nWarning: Installer or executable file. Make sure you trust the source.</string>
+    <string name="ext_dl_started">Download started: %s</string>
+    <string name="ext_dl_failed">Could not save file.</string>
+
+    <string name="media_no_videos">No videos detected. Play the video briefly and try again.</string>
+    <string name="media_video_item">%1$s video%2$s</string>
+    <string name="media_videos_empty">No detected videos.</string>
+    <string name="media_no_images">No images detected. Scroll the page a bit and try again.</string>
+    <string name="media_images_empty">No detected images.</string>
+    <string name="media_saved_on_device_suffix"> · Kept on device</string>
+    <string name="media_save_all">Save all</string>
+    <string name="media_batch_image_title">Save all images</string>
+    <string name="media_batch_image_msg">Save %1$d detected images to Downloads folder?%2$s</string>
+    <string name="media_image_private_msg">Save to Downloads folder?\n\n%s\nFiles saved from private tabs remain on your device.</string>
+    <string name="media_video_https_only">Only HTTPS videos can be saved.</string>
+    <string name="media_dash_unsupported">DASH (.mpd) streams are not supported.</string>
+    <string name="media_hls_hint">\n\nSaves unencrypted HLS streams as one file. Encrypted/DRM videos cannot be saved.</string>
+    <string name="media_private_hint">\nFiles saved from private tabs remain on your device.</string>
+    <string name="media_video_confirm_msg">Save to Downloads folder?\n\n%1$s\nSource: %2$s%3$s%4$s</string>
+
+    <string name="dl_https_only">Only HTTPS addresses can be saved.</string>
+    <string name="dl_image_https_only">Only HTTPS image files can be saved.</string>
+    <string name="dl_no_https_images">No HTTPS images to save.</string>
+    <string name="dl_connecting">Connecting…</string>
+    <string name="dl_saving">Saving…</string>
+    <string name="dl_saving_file">Saving file…</string>
+    <string name="dl_saving_video">Saving video…</string>
+    <string name="dl_saving_stream">Saving stream video…</string>
+    <string name="dl_saving_image">Saving image…</string>
+    <string name="dl_saving_images_batch">Saving images…</string>
+    <plurals name="dl_images_count_title">
+        <item quantity="one">%d image</item>
+        <item quantity="other">%d images</item>
+    </plurals>
+    <string name="dl_batch_progress">%1$d / %2$d saving…</string>
+    <string name="dl_segments_progress">%1$d / %2$d segments</string>
+    <string name="dl_saved">Saved: %s</string>
+    <string name="dl_canceled">Save canceled.</string>
+    <string name="dl_failed">Save failed.</string>
+    <string name="dl_failed_reason">Save failed (%s)</string>
+    <string name="dl_image_canceled">Image save canceled.</string>
+    <string name="dl_image_canceled_partial">Image save canceled (%d saved)</string>
+    <string name="dl_image_failed">Could not save image.</string>
+    <string name="dl_image_failed_reason">Image save failed (%s)</string>
+    <plurals name="dl_images_done">
+        <item quantity="one">Saved %d image</item>
+        <item quantity="other">Saved %d images</item>
+    </plurals>
+    <plurals name="dl_images_partial">
+        <item quantity="one">Saved %1$d image (%2$d failed)</item>
+        <item quantity="other">Saved %1$d images (%2$d failed)</item>
+    </plurals>
+    <string name="dl_err_no_body">Empty response body</string>
+    <string name="dl_err_empty">Empty response</string>
+    <string name="dl_err_timeout">Request timed out</string>
+    <string name="dl_err_not_image">Not an image response</string>
+    <string name="dl_err_image_too_large">Image is too large</string>
+    <string name="dl_err_empty_image">Empty image response</string>
+    <string name="dl_err_not_video">Not a video response (%s)</string>
+    <string name="dl_err_playlist_resp">Playlist file, not a video</string>
+    <string name="dl_hls_checking">Checking playlist…</string>
+    <string name="dl_hls_load_failed">Could not load playlist.</string>
+    <string name="dl_hls_sub_load_failed">Could not load variant playlist.</string>
+    <string name="dl_hls_encrypted">Encrypted/DRM streams cannot be saved.</string>
+    <string name="dl_hls_quality">Quality</string>
+    <string name="dl_hls_pick_quality">Select quality</string>
+    <string name="dl_hls_pick_quality_no_audio">Select quality (may have no audio)</string>
+    <string name="dl_hls_live">Live streams cannot be saved.</string>
+    <string name="dl_hls_byterange">Byte-range HLS streams are not supported.</string>
+    <string name="dl_hls_too_long">Videos over %d segments cannot be saved.</string>
+    <string name="dl_hls_insecure_seg">Cannot save stream containing non-HTTPS segments.</string>
+    <string name="dl_hls_no_segments">No video segments found.</string>
+    <string name="dl_hls_separate_audio_note">Note: This stream separates audio, so the saved video may have no sound.</string>
+    <string name="dl_err_seg_no_body">Empty segment body</string>
+    <string name="dl_err_seg_insecure">Blocked non-HTTPS redirect</string>
+    <string name="dl_err_seg_not_video">Not a video segment</string>
+    <string name="dl_err_seg_too_large">Segment size exceeded</string>
+    <string name="dl_err_seg_empty">Empty segment response</string>
+    <string name="dl_err_playlist_too_large">Playlist is too large</string>
+
+    <!-- Web prompts & permissions -->
+    <string name="prompt_alert">Alert</string>
+    <string name="prompt_confirm">Confirm</string>
+    <string name="prompt_input">Input</string>
+    <string name="prompt_select_item">Select item</string>
+    <string name="prompt_disabled_item">%s (unavailable)</string>
+    <string name="prompt_username">Username</string>
+    <string name="prompt_password">Password</string>
+    <string name="prompt_auth_required">Authentication required</string>
+    <string name="prompt_sign_in">Sign in</string>
+    <string name="prompt_leave_title">Leave page</string>
+    <string name="prompt_leave_msg">Unsaved changes may be lost. Leave this page?</string>
+    <string name="prompt_leave">Leave</string>
+    <string name="prompt_stay">Stay</string>
+    <string name="prompt_repost_title">Resubmit form</string>
+    <string name="prompt_repost_msg">Reloading will resend previously submitted form data. Continue?</string>
+    <string name="prompt_resend">Resend</string>
+    <string name="perm_drm">Allow protected media (DRM) playback?</string>
+    <string name="perm_storage">Allow persistent storage for this site?</string>
+    <string name="perm_third_party">Allow third-party cookie and site data access?</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="8dp" android:foreground="?android:attr/selectableItemBackground" android:minHeight="68dp" android:background="@drawable/tab_card" android:paddingTop="8dp" android:paddingBottom="8dp" android:focusable="true">
+    <TextView android:layout_width="32dp" android:layout_height="32dp" android:gravity="center" android:textSize="13sp" android:textStyle="bold" android:background="@drawable/bar" android:textColor="@color/accent" android:layout_marginEnd="10dp" android:id="@+id/tabIndex" />
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="2dp" android:paddingBottom="2dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/pageTitle" android:maxLines="1" android:ellipsize="end" android:textSize="15sp" android:textColor="@color/input_text" android:textStyle="bold" android:singleLine="true" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/pageDomain" android:maxLines="1" android:ellipsize="end" android:textSize="12sp" android:textColor="@color/secondary" android:layout_marginTop="3dp" />
+    </LinearLayout>
+    <ImageButton style="@style/Control" android:id="@+id/closeButton" android:layout_width="40dp" android:layout_height="40dp" android:padding="10dp" android:src="@drawable/ic_clear" android:contentDescription="@string/cd_close_tab" />
+</LinearLayout>

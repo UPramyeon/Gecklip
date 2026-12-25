@@ -1,0 +1,131 @@
+name: Gecklip CI
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      USE_DEBUG_KEY: ${{ github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')) }}
+      USE_RELEASE_KEY: ${{ startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') }}
+    outputs:
+      has_release: ${{ steps.keystores.outputs.has_release }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Check Android colors and resources
+        run: python3 checks/resources.py
+
+      - name: Check ad filter
+        run: node checks/filters.js
+
+      - name: Check SNI proxy extension
+        run: node checks/sni_proxy.js
+
+      - name: Check media sniffer extension
+        run: node checks/media_sniffer.js
+
+      - name: Check reading position extension
+        run: node checks/reading.js
+
+      - name: Check navigation and policy rules
+        run: sh checks/run.sh
+
+      - name: Prepare signing keystores
+        id: keystores
+        env:
+          DEBUG_KEYSTORE_BASE64: ${{ env.USE_DEBUG_KEY == 'true' && secrets.DEBUG_KEYSTORE_BASE64 || '' }}
+          RELEASE_KEYSTORE_BASE64: ${{ env.USE_RELEASE_KEY == 'true' && secrets.RELEASE_KEYSTORE_BASE64 || '' }}
+        run: |
+          if [ -n "$DEBUG_KEYSTORE_BASE64" ]; then
+            printf '%s' "$DEBUG_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/debug-signing.p12"
+            chmod 600 "$RUNNER_TEMP/debug-signing.p12"
+            echo "SIGNING_KEYSTORE_PATH=$RUNNER_TEMP/debug-signing.p12" >> "$GITHUB_ENV"
+          fi
+          if [ -n "$RELEASE_KEYSTORE_BASE64" ]; then
+            printf '%s' "$RELEASE_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release-signing.p12"
+            chmod 600 "$RUNNER_TEMP/release-signing.p12"
+            echo "RELEASE_KEYSTORE_PATH=$RUNNER_TEMP/release-signing.p12" >> "$GITHUB_ENV"
+            echo "has_release=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_release=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run tests and build APKs
+        env:
+          SIGNING_KEYSTORE_PASSWORD: ${{ env.USE_DEBUG_KEY == 'true' && secrets.DEBUG_KEYSTORE_PASSWORD || '' }}
+          SIGNING_KEY_ALIAS: ${{ env.USE_DEBUG_KEY == 'true' && secrets.DEBUG_KEY_ALIAS || '' }}
+          SIGNING_KEY_PASSWORD: ${{ env.USE_DEBUG_KEY == 'true' && secrets.DEBUG_KEY_PASSWORD || '' }}
+          RELEASE_KEYSTORE_PASSWORD: ${{ env.USE_RELEASE_KEY == 'true' && secrets.RELEASE_KEYSTORE_PASSWORD || '' }}
+          RELEASE_KEY_ALIAS: ${{ env.USE_RELEASE_KEY == 'true' && secrets.RELEASE_KEY_ALIAS || '' }}
+          RELEASE_KEY_PASSWORD: ${{ env.USE_RELEASE_KEY == 'true' && secrets.RELEASE_KEY_PASSWORD || '' }}
+        run: |
+          if [ "${{ steps.keystores.outputs.has_release }}" = "true" ]; then
+            sh ./gradlew :app:testDebugUnitTest :app:assembleRelease :app:assembleDebug --stacktrace
+            cp app/build/outputs/apk/release/app-release.apk app/build/outputs/apk/release/Gecklip.apk
+          else
+            sh ./gradlew :app:testDebugUnitTest :app:assembleDebug --stacktrace
+          fi
+
+      - name: Clean up temporary keystores
+        if: always()
+        run: rm -f "$RUNNER_TEMP/debug-signing.p12" "$RUNNER_TEMP/release-signing.p12"
+
+      - name: Verify signed Release APK
+        if: steps.keystores.outputs.has_release == 'true'
+        run: python3 checks/apk.py app/build/outputs/apk/release/Gecklip.apk release
+
+      - name: Verify non-debuggable test APK
+        run: python3 checks/apk.py app/build/outputs/apk/debug/app-debug.apk debug
+
+      - name: Upload Release APK for tag or manual run
+        if: steps.keystores.outputs.has_release == 'true' && (github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v'))
+        uses: actions/upload-artifact@v4
+        with:
+          name: Gecklip-release-apk
+          path: app/build/outputs/apk/release/Gecklip.apk
+          retention-days: 7
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v') && needs.build.outputs.has_release == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download Release APK
+        uses: actions/download-artifact@v4
+        with:
+          name: Gecklip-release-apk
+          path: dist
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/Gecklip.apk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Gecklip $GITHUB_REF_NAME" \
+            --generate-notes
